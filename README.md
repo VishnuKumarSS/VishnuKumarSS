@@ -23,7 +23,7 @@
 - **[QScout ML](https://www.qmarkets.net/products/technology-scouting-software/)**: Technology scouting: scraping and LLM pipelines that gather company data at scale and store it in MongoDB.
 - **[Toloka](https://toloka.ai/)**: Data for AI: reviewing and refining code solutions.
 
-Client work lives in private repositories, on my work accounts [@ss-vishnukumar-tft](https://github.com/ss-vishnukumar-tft) and [@kumar-vishnu-accessibe](https://github.com/kumar-vishnu-accessibe) and on Bitbucket, so most of it doesn't show on this profile.
+Most of my contributions don't show on this profile. Client work happens in private repositories on my work accounts [@ss-vishnukumar-tft](https://github.com/ss-vishnukumar-tft) and [@kumar-vishnu-accessibe](https://github.com/kumar-vishnu-accessibe), on GitLab and Bitbucket, or in client accounts that can't be shared.
 
 ### Projects
 
