@@ -40,11 +40,6 @@ Most of my contributions don't show on this profile. Client work happens in priv
   <img src="assets/stack-light.svg" width="100%" alt="Stack. Languages: Python, JavaScript, TypeScript, HTML, CSS, C. Backend: Django, DRF, Flask, FastAPI, Celery, RabbitMQ, WebSockets, REST APIs, ORM, PyTest. Frontend: React, Next.js, Tailwind CSS, shadcn/ui, Zustand, Bootstrap, Web Accessibility. Data and storage: PostgreSQL, MongoDB, Redis, MinIO, Firebase, Supabase, Vector Search. DevOps and cloud: Docker, Kubernetes, AWS, Linux, Git, GitHub, tusd. AI: LLMs, RAG, Embeddings, AI Agents, MCP, Claude Code, Cursor, Jina. Tools: Figma, Photoshop, Postman, VS Code.">
 </picture>
 
-### Education
-
-- **B.E.**, PSNA College of Engineering and Technology, Dindigul · 2018 to 2022
-- **HSC**, MRR MAVMM Matric Hr. Sec. School, Madurai · 2016 to 2018
-
 ### Links
 
 [Website](https://vishnukumarss.in) · [Resume](https://vishnukumarss.in/resume) · [LinkedIn](https://www.linkedin.com/in/vishnukumarss/) · [X](https://x.com/vishnukumarss) · [Instagram](https://www.instagram.com/starzcodes/)
