@@ -5,35 +5,15 @@
   </picture>
 </a>
 
-### About
-
-- I'm a **full stack developer** with 4+ years of experience, building **backends** with Python, Django and FastAPI and **frontends** with React and Next.js.
-- At [Think Future Technologies](https://tftus.com) I build backends, data pipelines, chatbots and accessibility tooling for clients like **CAIR** (Centre for Artificial Intelligence and Robotics), [AccessiBe](https://accessibe.com), [Self.Best](https://self.best/home) and [BSES](https://www.bsesdelhi.com/web/bses).
-- Lately I'm deep into **AI-assisted development** (Claude Code, Cursor, MCP) and LLM systems: RAG, embeddings and agents.
-- I'm into clean design, smooth UI/UX, and learning things I didn't know five minutes ago.
+I'm a full stack developer with 4.5+ years of building web apps end to end, which means I get blamed for bugs in the API and in the button. Backends in Python, Django and FastAPI, frontends in React and Next.js. Lately I'm deep into LLMs, RAG and agents, and AI-assisted development with Claude Code and Cursor, where my main job is reviewing code I apparently asked for. Recruiters: yes, I'm open to work, and yes, the resume is linked at the bottom.
 
 ### Experience
 
-**Software Engineer L2** at [Think Future Technologies](https://tftus.com) · Full-time, remote · Mar 2022 to now
-
-- **CAIR 4.0** (Sep 2026 to now): A speech and text processing platform for the Centre for Artificial Intelligence and Robotics. I work on the Django backend: resumable uploads with tusd and MinIO, event-driven pipelines on RabbitMQ, the policy engine, document status and plug-in analysis modules.
-- **[AccessiBe](https://accessibe.com/)** (Apr 2025 to Sep 2026): Accessibility patches that make live customer websites work with keyboards and screen readers, following WCAG and ADA. Introduced an agentic workflow with Cursor that the whole team adopted.
-- **[Self.Best](https://self.best/home)**: Helps employees get unstuck while learning and stay focused while working. I built and published its chatbots on Slack, Google Chat, Microsoft Teams and the web.
-- **[BSES](https://www.bsesdelhi.com/web/bses)**: Extracts key details from documents like deeds and leases using OCR and LLMs, with logical validation.
-- **[QScout ML](https://www.qmarkets.net/products/technology-scouting-software/)**: Technology scouting: scraping and LLM pipelines that gather company data at scale and store it in MongoDB.
-- **[Toloka](https://toloka.ai/)**: Data for AI: reviewing and refining code solutions.
-
-Most of my contributions don't show on this profile. Client work happens in private repositories on my work accounts [@ss-vishnukumar-tft](https://github.com/ss-vishnukumar-tft) and [@kumar-vishnu-accessibe](https://github.com/kumar-vishnu-accessibe), on GitLab and Bitbucket, or in client accounts that can't be shared.
+I've been a Software Engineer L2 at [Think Future Technologies](https://tftus.com) since Mar 2022, which in JavaScript years is roughly a century. There I've built the Django backend of **CAIR 4.0**, a speech and text platform for the Centre for Artificial Intelligence and Robotics, accessibility fixes that make live websites usable with keyboards and screen readers at [AccessiBe](https://accessibe.com/), chatbots on Slack, Teams, Google Chat and the web for [Self.Best](https://self.best/home) (one bot, four platforms, four sets of docs that disagree), OCR and LLM document extraction for [BSES](https://www.bsesdelhi.com/web/bses) so nobody has to read property deeds by hand, scraping and LLM pipelines for [QScout ML](https://www.qmarkets.net/products/technology-scouting-software/), and code reviews for AI training data at [Toloka](https://toloka.ai/). Most of it lives in private repos on my work accounts [@ss-vishnukumar-tft](https://github.com/ss-vishnukumar-tft) and [@kumar-vishnu-accessibe](https://github.com/kumar-vishnu-accessibe), so the green squares here are not the whole story.
 
 ### Projects
 
-A few favourites, not the full list. More on [my website](https://vishnukumarss.in/projects) and in [my repositories](https://github.com/VishnuKumarSS?tab=repositories), and plenty more client work I can't show.
-
-- **[GVerify](https://gverify.in/)**: end-to-end background verification platform, so companies know who they're hiring before day one. Django, React, PostgreSQL, AWS.
-- **[Food Management System](https://github.com/VishnuKumarSS/Food-Management-System-ReactJS-FE)**: restaurant inventory, orders and carts with role-based access, so the waiter can't quietly edit the menu. Django, React, PostgreSQL. [Demo](https://drive.google.com/file/d/1KYgYILdYw5YqYj5P_eKDqC2QCJ2H9-n_/view)
-- **[User Management Dashboard](https://github.com/VishnuKumarSS/User-Management-Admin-Dashboard)**: admin dashboard with session and Firebase authentication, for keeping an eye on who gets in. Flask, React, PostgreSQL. [Demo](https://drive.google.com/file/d/1xr9JoYgBzbnaRlnQROkDNRYLxAlBOQBN/view)
-- **[Society Management Application](https://github.com/VishnuKumarSS/Society-Management-Application)**: houses for sale and rent, news, complaints and OTP sign-up. Everything a residents' association argues about, in one app. Django, PostgreSQL, Docker.
-- **[Interactive Chat Application](https://github.com/VishnuKumarSS/Interactive-Chat-App-Websockets)**: real-time chat rooms over WebSockets, no refresh button needed. Django, PostgreSQL. [Demo](https://drive.google.com/file/d/1XrbaHsNHMtNsktpIywMX5QZrIxP1e2uH/view)
+Outside work, because one codebase a day is apparently not enough, I've built [GVerify](https://gverify.in/), a background verification platform on Django, React and AWS, a [food management system](https://github.com/VishnuKumarSS/Food-Management-System-ReactJS-FE) for restaurant orders and inventory, a [user management dashboard](https://github.com/VishnuKumarSS/User-Management-Admin-Dashboard) with Firebase sign-in, a [society management app](https://github.com/VishnuKumarSS/Society-Management-Application) for housing listings, news and complaints (mostly complaints), and a [real-time chat app](https://github.com/VishnuKumarSS/Interactive-Chat-App-Websockets) over WebSockets. More on [my website](https://vishnukumarss.in/projects), if you're still reading.
 
 ### Stack
 
