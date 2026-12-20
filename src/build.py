@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Draws the two images the profile README uses: the name header and the stack.
+"""Writes the profile README and draws its two images: the name header and the stack.
+
+About, Experience and Projects are plain Markdown so their text can be selected,
+copied and indexed; the images carry only what is visual.
 
     python3 src/build.py
 
@@ -43,6 +46,47 @@ STACK = [
                         ("vscode", "VS Code")]),
     ("Operating Systems", [("macos", "macOS"), ("linux", "Linux"), ("windows", "Windows")]),
 ]
+
+# Short, a little fun. Same facts as the website (portfolio/src/data). (left label, meta, text, tech)
+ABOUT = ("About", "the short version", [
+    ("The job", "", "I build web apps end to end, which means I get blamed for bugs in the API and in the button.", ""),
+    ("Home turf", "", "Python, Django and FastAPI on the back. React and Next.js up front. Opinions about 2px.", ""),
+    ("Lately", "", "LLMs, RAG and agents, and arguing with Claude Code about who wrote the bug.", ""),
+    ("Mileage", "", "Almost 5 years in. Still reading the docs after it breaks.", ""),
+])
+EXPERIENCE = ("Experience", "Software Engineer L2 at Think Future Technologies · Mar 2022 → now", [
+    ("CAIR 4.0", "Sep 2026 → now", "Django backend for the Centre for Artificial Intelligence and Robotics: resumable uploads, RabbitMQ pipelines, plug-in modules.", "Django · RabbitMQ · MinIO"),
+    ("AccessiBe", "Apr 2025 → Sep 2026", "Accessibility patches for live websites. Also got the whole team hooked on an agentic Cursor workflow.", "TypeScript · WCAG · Cursor"),
+    ("Self.Best", "", "Chatbots on Slack, Teams, Google Chat and the web. Four bots, one brain, zero drift.", "Django · Celery · WebSockets"),
+    ("BSES", "", "OCR and LLMs reading property deeds, so humans don't have to.", "Django · React · OCR"),
+    ("QScout ML", "", "Scraping and LLM pipelines chewing through 1M+ companies a day.", "Celery · SQS · MongoDB"),
+    ("Toloka", "", "Reviewed code solutions for AI training data. Politely.", "Python · TypeScript"),
+])
+PROJECTS = ("Projects", "built because nobody stopped me", [
+    ("GVerify", "", "Background verification, end to end: APIs, human review, reports.", "Django · React · AWS"),
+    ("Food Management", "", "Restaurant orders and inventory, with roles so the intern can't delete the menu.", "Django · React"),
+    ("User Management", "", "Admin dashboard with Firebase sign-in. Only admins get the delete button.", "Flask · React"),
+    ("Society Management", "", "Houses, news and complaints for a housing society. Mostly complaints.", "Django · Docker"),
+    ("Chat App", "", "Chat rooms over WebSockets. Messages arrive before you can regret them.", "Django · WebSockets"),
+])
+
+LINKS = {
+    "Think Future Technologies": "https://tftus.com",
+    "AccessiBe": "https://accessibe.com/",
+    "Self.Best": "https://self.best/home",
+    "BSES": "https://www.bsesdelhi.com/web/bses",
+    "QScout ML": "https://www.qmarkets.net/products/technology-scouting-software/",
+    "Toloka": "https://toloka.ai/",
+    "GVerify": "https://gverify.in/",
+    "Food Management": "https://github.com/VishnuKumarSS/Food-Management-System-ReactJS-FE",
+    "User Management": "https://github.com/VishnuKumarSS/User-Management-Admin-Dashboard",
+    "Society Management": "https://github.com/VishnuKumarSS/Society-Management-Application",
+    "Chat App": "https://github.com/VishnuKumarSS/Interactive-Chat-App-Websockets",
+}
+WORK_ACCOUNTS = ["ss-vishnukumar-tft", "kumar-vishnu-accessibe"]
+FOOTER_LINKS = [("Website", "https://vishnukumarss.in"), ("Resume", "https://vishnukumarss.in/resume"),
+                ("LinkedIn", "https://www.linkedin.com/in/vishnukumarss/"), ("X", "https://x.com/vishnukumarss"),
+                ("Instagram", "https://www.instagram.com/starzcodes/")]
 
 W = 840
 THEMES = {
@@ -116,15 +160,55 @@ def stack(t):
                  f'{n:02d}</tspan><tspan dx="6" fill="{t["fg"]}">{escape(category)}</tspan></text>')
         y = row_y + bh + 12
     label = "Stack. " + " ".join(f"{c}: {', '.join(i for _, i in items)}." for c, items in STACK)
-    return document(y, "".join(b), label, ["sans-400", "mono-400"])
+    return document(y, "".join(b), label, ["sans-400", "sans-500", "mono-400"])
+
+
+def picture(name, href, alt):
+    return (f'<a href="{href}">\n  <picture>\n'
+            f'    <source media="(prefers-color-scheme: dark)" srcset="assets/{name}-dark.svg">\n'
+            f'    <img src="assets/{name}-light.svg" width="100%" alt="{escape(alt, {chr(34): "&quot;"})}">\n'
+            f'  </picture>\n</a>')
+
+
+def md_section(section, linked=True):
+    title, aside, rows = section
+    out = [f"### {title} `{aside}`" if aside else f"### {title}", ""]
+    for name, meta, desc, tech in rows:
+        label = f"[{name}]({LINKS[name]})" if linked and name in LINKS else name
+        chips = " ".join(f"`{x.strip()}`" for x in tech.split("·")) if tech else ""
+        when = f" `{meta}`" if meta else ""
+        out.append(f"- **{label}**{when} · {desc} {chips}".rstrip())
+    return "\n".join(out)
+
+
+def readme():
+    accounts = " and ".join(f"[@{a}](https://github.com/{a})" for a in WORK_ACCOUNTS)
+    title, aside, rows = EXPERIENCE
+    role, at_rest = aside.split(" at ", 1)
+    company, when = at_rest.split(" · ", 1)
+    experience = md_section(("Experience", "", rows)).replace(
+        "### Experience\n", f"### Experience\n\n**{role}** at [{company}]({LINKS[company]}) `{when}`\n", 1)
+    stack_alt = "Stack. " + " ".join(f"{c}: {', '.join(i for _, i in items)}." for c, items in STACK)
+    parts = [
+        picture("header", "https://vishnukumarss.in", f"{NAME}. {TAGLINE} {AVAILABILITY or ''}".strip()),
+        md_section(ABOUT, linked=False),
+        experience + f"\n\n<sub>Most of my work lives in private repos on {accounts}, GitLab, Bitbucket "
+                     f"and client accounts I can't share. Receipts on request.</sub>",
+        md_section(PROJECTS),
+        "### Stack `the toolbox`\n\n" + picture("stack", "https://vishnukumarss.in", stack_alt),
+        " · ".join(f"[{t}]({u})" for t, u in FOOTER_LINKS),
+    ]
+    return "\n\n".join(parts) + "\n"
 
 
 def main():
     OUT.mkdir(exist_ok=True)
-    for name, build in (("header", header), ("stack", stack)):
+    builds = (("header", header), ("stack", stack))
+    for name, build in builds:
         for theme, t in THEMES.items():
             (OUT / f"{name}-{theme}.svg").write_text(build(t))
-    print("Built assets/header-*.svg and assets/stack-*.svg")
+    (SRC.parent / "README.md").write_text(readme())
+    print("Built README.md and", ", ".join(f"assets/{n}-*.svg" for n, _ in builds))
 
 
 if __name__ == "__main__":
