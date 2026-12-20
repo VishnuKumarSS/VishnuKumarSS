@@ -97,24 +97,25 @@ def header(t):
 
 
 def stack(t):
-    left, bh, gap, pad = 168, 24, 6, 5
+    # Small tiles: icon 11, label 11, tile 19 tall, so the stack reads as a compact list
+    left, bh, gap, pad, ic, fs = 156, 19, 5, 4, 11, 11
     b, y = [], 0
     for n, (category, items) in enumerate(STACK, 1):
         if n > 1:
             b.append(f'<line x1="0" x2="{W}" y1="{y + 0.5}" y2="{y + 0.5}" stroke="{t["line"]}"/>')
-        top = row_y = y + 12
+        top = row_y = y + 9
         x = left
         for key, label in items:
-            w = pad + 14 + pad + width_of(label, "mono-400", 12) + pad + 1
+            w = pad + ic + pad + width_of(label, "mono-400", fs) + pad + 1
             if x + w > W:
                 x, row_y = left, row_y + bh + gap
             b.append(f'<rect x="{x + 0.5:.1f}" y="{row_y + 0.5}" width="{w - 1:.1f}" height="{bh - 1}" '
-                     f'fill="{t["tile"]}" stroke="{t["border"]}"/>' + icon(key, x + pad, row_y + 5, 14, t["muted"])
-                     + text(x + pad + 14 + pad, row_y + 16, label, "mono-400", 12, t["fg"]))
+                     f'fill="{t["tile"]}" stroke="{t["border"]}"/>' + icon(key, x + pad, row_y + 4, ic, t["muted"])
+                     + text(x + pad + ic + pad, row_y + 13.5, label, "mono-400", fs, t["fg"]))
             x += w + gap
-        b.append(f'<text class="s" x="0" y="{top + 16.5}" font-size="14"><tspan class="m" fill="{t["muted"]}">'
+        b.append(f'<text class="s" x="0" y="{top + 14}" font-size="13"><tspan class="m" fill="{t["muted"]}">'
                  f'{n:02d}</tspan><tspan dx="6" fill="{t["fg"]}">{escape(category)}</tspan></text>')
-        y = row_y + bh + 12
+        y = row_y + bh + 9
     label = "Stack. " + " ".join(f"{c}: {', '.join(i for _, i in items)}." for c, items in STACK)
     return document(y, "".join(b), label, ["sans-400", "mono-400"])
 
