@@ -1,45 +1,50 @@
 <a href="https://vishnukumarss.in">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" width="100%" alt="Vishnu Kumar S S. Full stack developer · Building web apps end to end, from APIs to interfaces. Open to work">
+    <img src="assets/header-light.svg" width="100%" alt="Vishnu Kumar S S. Full stack developer. Building web apps end to end, from APIs to interfaces. Open to work.">
   </picture>
 </a>
 
 ### About
 
-- I build web apps end to end, which means I get blamed for bugs in the API and in the button.
-- Python, Django and FastAPI on the back. React and Next.js up front. Opinions about 2px.
-- LLMs, RAG and agents, and arguing with Claude Code about who wrote the bug.
-- Almost 5 years in. Still reading the docs after it breaks.
+- I'm a **full stack developer** with 4+ years of experience, building **backends** with Python, Django and FastAPI and **frontends** with React and Next.js.
+- At [Think Future Technologies](https://tftus.com) I build backends, data pipelines, chatbots and accessibility tooling for clients like **CAIR** (Centre for Artificial Intelligence and Robotics), [AccessiBe](https://accessibe.com), [Self.Best](https://self.best/home) and [BSES](https://www.bsesdelhi.com/web/bses).
+- Lately I'm deep into **AI-assisted development** (Claude Code, Cursor, MCP) and LLM systems: RAG, embeddings and agents.
+- I'm into clean design, smooth UI/UX, and learning things I didn't know five minutes ago.
 
 ### Experience
 
-**Software Engineer L2** at [Think Future Technologies](https://tftus.com) `Mar 2022 → now`
+**Software Engineer L2** at [Think Future Technologies](https://tftus.com) · Full-time, remote · Mar 2022 to now
 
-- **CAIR 4.0** `Sep 2026 → now` · Django backend for the Centre for Artificial Intelligence and Robotics: resumable uploads, RabbitMQ pipelines, plug-in modules. `Django` `RabbitMQ` `MinIO`
-- **[AccessiBe](https://accessibe.com/)** `Apr 2025 → Sep 2026` · Accessibility patches for live websites. Also got the whole team hooked on an agentic Cursor workflow. `TypeScript` `WCAG` `Cursor`
-- **[Self.Best](https://self.best/home)** · Chatbots on Slack, Teams, Google Chat and the web. Four bots, one brain, zero drift. `Django` `Celery` `WebSockets`
-- **[BSES](https://www.bsesdelhi.com/web/bses)** · OCR and LLMs reading property deeds, so humans don't have to. `Django` `React` `OCR`
-- **[QScout ML](https://www.qmarkets.net/products/technology-scouting-software/)** · Scraping and LLM pipelines chewing through 1M+ companies a day. `Celery` `SQS` `MongoDB`
-- **[Toloka](https://toloka.ai/)** · Reviewed code solutions for AI training data. Politely. `Python` `TypeScript`
+- **CAIR 4.0** (Sep 2026 to now): A speech and text processing platform for the Centre for Artificial Intelligence and Robotics. I work on the Django backend: resumable uploads with tusd and MinIO, event-driven pipelines on RabbitMQ, the policy engine, document status and plug-in analysis modules.
+- **[AccessiBe](https://accessibe.com/)** (Apr 2025 to Sep 2026): Accessibility patches that make live customer websites work with keyboards and screen readers, following WCAG and ADA. Introduced an agentic workflow with Cursor that the whole team adopted.
+- **[Self.Best](https://self.best/home)**: Helps employees get unstuck while learning and stay focused while working. I built and published its chatbots on Slack, Google Chat, Microsoft Teams and the web.
+- **[BSES](https://www.bsesdelhi.com/web/bses)**: Extracts key details from documents like deeds and leases using OCR and LLMs, with logical validation.
+- **[QScout ML](https://www.qmarkets.net/products/technology-scouting-software/)**: Technology scouting: scraping and LLM pipelines that gather company data at scale and store it in MongoDB.
+- **[Toloka](https://toloka.ai/)**: Data for AI: reviewing and refining code solutions.
 
-<sub>Most of my work lives in private repos on [@ss-vishnukumar-tft](https://github.com/ss-vishnukumar-tft) and [@kumar-vishnu-accessibe](https://github.com/kumar-vishnu-accessibe), GitLab, Bitbucket and client accounts I can't share.</sub>
+Most of my contributions don't show on this profile. Client work happens in private repositories on my work accounts [@ss-vishnukumar-tft](https://github.com/ss-vishnukumar-tft) and [@kumar-vishnu-accessibe](https://github.com/kumar-vishnu-accessibe), on GitLab and Bitbucket, or in client accounts that can't be shared.
 
 ### Projects
 
-- **[GVerify](https://gverify.in/)** · Background verification, end to end: APIs, human review, reports. `Django` `React` `AWS`
-- **[Food Management](https://github.com/VishnuKumarSS/Food-Management-System-ReactJS-FE)** · Restaurant orders and inventory, with roles so the intern can't delete the menu. `Django` `React`
-- **[User Management](https://github.com/VishnuKumarSS/User-Management-Admin-Dashboard)** · Admin dashboard with Firebase sign-in. Only admins get the delete button. `Flask` `React`
-- **[Society Management](https://github.com/VishnuKumarSS/Society-Management-Application)** · Houses, news and complaints for a housing society. Mostly complaints. `Django` `Docker`
-- **[Chat App](https://github.com/VishnuKumarSS/Interactive-Chat-App-Websockets)** · Chat rooms over WebSockets. Messages arrive before you can regret them. `Django` `WebSockets`
+- **[GVerify](https://gverify.in/)**: end-to-end background verification platform. Django, React, PostgreSQL, AWS.
+- **[Food Management System](https://github.com/VishnuKumarSS/Food-Management-System-ReactJS-FE)**: restaurant inventory, orders and carts with role-based access. Django, React, PostgreSQL. [Demo](https://drive.google.com/file/d/1KYgYILdYw5YqYj5P_eKDqC2QCJ2H9-n_/view)
+- **[User Management Dashboard](https://github.com/VishnuKumarSS/User-Management-Admin-Dashboard)**: admin dashboard with session and Firebase authentication. Flask, React, PostgreSQL. [Demo](https://drive.google.com/file/d/1xr9JoYgBzbnaRlnQROkDNRYLxAlBOQBN/view)
+- **[Society Management Application](https://github.com/VishnuKumarSS/Society-Management-Application)**: houses for sale and rent, news, complaints and OTP sign-up. Django, PostgreSQL, Docker.
+- **[Interactive Chat Application](https://github.com/VishnuKumarSS/Interactive-Chat-App-Websockets)**: asynchronous chat rooms over WebSockets. Django, PostgreSQL. [Demo](https://drive.google.com/file/d/1XrbaHsNHMtNsktpIywMX5QZrIxP1e2uH/view)
 
 ### Stack
 
-<a href="https://vishnukumarss.in">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-    <img src="assets/stack-light.svg" width="100%" alt="Stack. Languages: Python, JavaScript, TypeScript, HTML, CSS, C. Backend: Django, DRF, Flask, FastAPI, Celery, RabbitMQ, WebSockets, REST APIs, ORM, PyTest. Frontend: React, Next.js, Tailwind CSS, shadcn/ui, Zustand, Bootstrap, Web Accessibility. Data &amp; Storage: PostgreSQL, MongoDB, Redis, MinIO, Firebase, Supabase, Vector Search. DevOps &amp; Cloud: Docker, Kubernetes, AWS (EC2, S3, SQS), Linux, Git, GitHub, tusd. AI: LLMs, RAG, Embeddings, AI Agents, MCP, Claude Code, Cursor, Jina. Tools &amp; Design: Figma, Photoshop, Postman, VS Code. Operating Systems: macOS, Linux, Windows.">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Stack. Languages: Python, JavaScript, TypeScript, HTML, CSS, C. Backend: Django, DRF, Flask, FastAPI, Celery, RabbitMQ, WebSockets, REST APIs, ORM, PyTest. Frontend: React, Next.js, Tailwind CSS, shadcn/ui, Zustand, Bootstrap, Web Accessibility. Data and storage: PostgreSQL, MongoDB, Redis, MinIO, Firebase, Supabase, Vector Search. DevOps and cloud: Docker, Kubernetes, AWS, Linux, Git, GitHub, tusd. AI: LLMs, RAG, Embeddings, AI Agents, MCP, Claude Code, Cursor, Jina. Tools: Figma, Photoshop, Postman, VS Code.">
+</picture>
+
+### Education
+
+- **B.E.**, PSNA College of Engineering and Technology, Dindigul · 2018 to 2022
+- **HSC**, MRR MAVMM Matric Hr. Sec. School, Madurai · 2016 to 2018
+
+### Links
 
 [Website](https://vishnukumarss.in) · [Resume](https://vishnukumarss.in/resume) · [LinkedIn](https://www.linkedin.com/in/vishnukumarss/) · [X](https://x.com/vishnukumarss) · [Instagram](https://www.instagram.com/starzcodes/)
