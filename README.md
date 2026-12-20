@@ -27,11 +27,13 @@ Most of my contributions don't show on this profile. Client work happens in priv
 
 ### Projects
 
-- **[GVerify](https://gverify.in/)**: end-to-end background verification platform. Django, React, PostgreSQL, AWS.
-- **[Food Management System](https://github.com/VishnuKumarSS/Food-Management-System-ReactJS-FE)**: restaurant inventory, orders and carts with role-based access. Django, React, PostgreSQL. [Demo](https://drive.google.com/file/d/1KYgYILdYw5YqYj5P_eKDqC2QCJ2H9-n_/view)
-- **[User Management Dashboard](https://github.com/VishnuKumarSS/User-Management-Admin-Dashboard)**: admin dashboard with session and Firebase authentication. Flask, React, PostgreSQL. [Demo](https://drive.google.com/file/d/1xr9JoYgBzbnaRlnQROkDNRYLxAlBOQBN/view)
-- **[Society Management Application](https://github.com/VishnuKumarSS/Society-Management-Application)**: houses for sale and rent, news, complaints and OTP sign-up. Django, PostgreSQL, Docker.
-- **[Interactive Chat Application](https://github.com/VishnuKumarSS/Interactive-Chat-App-Websockets)**: asynchronous chat rooms over WebSockets. Django, PostgreSQL. [Demo](https://drive.google.com/file/d/1XrbaHsNHMtNsktpIywMX5QZrIxP1e2uH/view)
+A few favourites, not the full list. More on [my website](https://vishnukumarss.in/projects) and in [my repositories](https://github.com/VishnuKumarSS?tab=repositories), and plenty more client work I can't show.
+
+- **[GVerify](https://gverify.in/)**: end-to-end background verification platform, so companies know who they're hiring before day one. Django, React, PostgreSQL, AWS.
+- **[Food Management System](https://github.com/VishnuKumarSS/Food-Management-System-ReactJS-FE)**: restaurant inventory, orders and carts with role-based access, so the waiter can't quietly edit the menu. Django, React, PostgreSQL. [Demo](https://drive.google.com/file/d/1KYgYILdYw5YqYj5P_eKDqC2QCJ2H9-n_/view)
+- **[User Management Dashboard](https://github.com/VishnuKumarSS/User-Management-Admin-Dashboard)**: admin dashboard with session and Firebase authentication, for keeping an eye on who gets in. Flask, React, PostgreSQL. [Demo](https://drive.google.com/file/d/1xr9JoYgBzbnaRlnQROkDNRYLxAlBOQBN/view)
+- **[Society Management Application](https://github.com/VishnuKumarSS/Society-Management-Application)**: houses for sale and rent, news, complaints and OTP sign-up. Everything a residents' association argues about, in one app. Django, PostgreSQL, Docker.
+- **[Interactive Chat Application](https://github.com/VishnuKumarSS/Interactive-Chat-App-Websockets)**: real-time chat rooms over WebSockets, no refresh button needed. Django, PostgreSQL. [Demo](https://drive.google.com/file/d/1XrbaHsNHMtNsktpIywMX5QZrIxP1e2uH/view)
 
 ### Stack
 
