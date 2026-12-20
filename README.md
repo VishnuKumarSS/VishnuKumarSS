@@ -5,12 +5,12 @@
   </picture>
 </a>
 
-### About `the short version`
+### About
 
-- **The job** · I build web apps end to end, which means I get blamed for bugs in the API and in the button.
-- **Home turf** · Python, Django and FastAPI on the back. React and Next.js up front. Opinions about 2px.
-- **Lately** · LLMs, RAG and agents, and arguing with Claude Code about who wrote the bug.
-- **Mileage** · Almost 5 years in. Still reading the docs after it breaks.
+- I build web apps end to end, which means I get blamed for bugs in the API and in the button.
+- Python, Django and FastAPI on the back. React and Next.js up front. Opinions about 2px.
+- LLMs, RAG and agents, and arguing with Claude Code about who wrote the bug.
+- Almost 5 years in. Still reading the docs after it breaks.
 
 ### Experience
 
@@ -23,9 +23,9 @@
 - **[QScout ML](https://www.qmarkets.net/products/technology-scouting-software/)** · Scraping and LLM pipelines chewing through 1M+ companies a day. `Celery` `SQS` `MongoDB`
 - **[Toloka](https://toloka.ai/)** · Reviewed code solutions for AI training data. Politely. `Python` `TypeScript`
 
-<sub>Most of my work lives in private repos on [@ss-vishnukumar-tft](https://github.com/ss-vishnukumar-tft) and [@kumar-vishnu-accessibe](https://github.com/kumar-vishnu-accessibe), GitLab, Bitbucket and client accounts I can't share. Receipts on request.</sub>
+<sub>Most of my work lives in private repos on [@ss-vishnukumar-tft](https://github.com/ss-vishnukumar-tft) and [@kumar-vishnu-accessibe](https://github.com/kumar-vishnu-accessibe), GitLab, Bitbucket and client accounts I can't share.</sub>
 
-### Projects `built because nobody stopped me`
+### Projects
 
 - **[GVerify](https://gverify.in/)** · Background verification, end to end: APIs, human review, reports. `Django` `React` `AWS`
 - **[Food Management](https://github.com/VishnuKumarSS/Food-Management-System-ReactJS-FE)** · Restaurant orders and inventory, with roles so the intern can't delete the menu. `Django` `React`
@@ -33,7 +33,7 @@
 - **[Society Management](https://github.com/VishnuKumarSS/Society-Management-Application)** · Houses, news and complaints for a housing society. Mostly complaints. `Django` `Docker`
 - **[Chat App](https://github.com/VishnuKumarSS/Interactive-Chat-App-Websockets)** · Chat rooms over WebSockets. Messages arrive before you can regret them. `Django` `WebSockets`
 
-### Stack `the toolbox`
+### Stack
 
 <a href="https://vishnukumarss.in">
   <picture>

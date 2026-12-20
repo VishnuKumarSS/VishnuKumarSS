@@ -48,11 +48,11 @@ STACK = [
 ]
 
 # Short, a little fun. Same facts as the website (portfolio/src/data). (left label, meta, text, tech)
-ABOUT = ("About", "the short version", [
-    ("The job", "", "I build web apps end to end, which means I get blamed for bugs in the API and in the button.", ""),
-    ("Home turf", "", "Python, Django and FastAPI on the back. React and Next.js up front. Opinions about 2px.", ""),
-    ("Lately", "", "LLMs, RAG and agents, and arguing with Claude Code about who wrote the bug.", ""),
-    ("Mileage", "", "Almost 5 years in. Still reading the docs after it breaks.", ""),
+ABOUT = ("About", "", [
+    ("", "", "I build web apps end to end, which means I get blamed for bugs in the API and in the button.", ""),
+    ("", "", "Python, Django and FastAPI on the back. React and Next.js up front. Opinions about 2px.", ""),
+    ("", "", "LLMs, RAG and agents, and arguing with Claude Code about who wrote the bug.", ""),
+    ("", "", "Almost 5 years in. Still reading the docs after it breaks.", ""),
 ])
 EXPERIENCE = ("Experience", "Software Engineer L2 at Think Future Technologies · Mar 2022 → now", [
     ("CAIR 4.0", "Sep 2026 → now", "Django backend for the Centre for Artificial Intelligence and Robotics: resumable uploads, RabbitMQ pipelines, plug-in modules.", "Django · RabbitMQ · MinIO"),
@@ -62,7 +62,7 @@ EXPERIENCE = ("Experience", "Software Engineer L2 at Think Future Technologies �
     ("QScout ML", "", "Scraping and LLM pipelines chewing through 1M+ companies a day.", "Celery · SQS · MongoDB"),
     ("Toloka", "", "Reviewed code solutions for AI training data. Politely.", "Python · TypeScript"),
 ])
-PROJECTS = ("Projects", "built because nobody stopped me", [
+PROJECTS = ("Projects", "", [
     ("GVerify", "", "Background verification, end to end: APIs, human review, reports.", "Django · React · AWS"),
     ("Food Management", "", "Restaurant orders and inventory, with roles so the intern can't delete the menu.", "Django · React"),
     ("User Management", "", "Admin dashboard with Firebase sign-in. Only admins get the delete button.", "Flask · React"),
@@ -177,7 +177,8 @@ def md_section(section, linked=True):
         label = f"[{name}]({LINKS[name]})" if linked and name in LINKS else name
         chips = " ".join(f"`{x.strip()}`" for x in tech.split("·")) if tech else ""
         when = f" `{meta}`" if meta else ""
-        out.append(f"- **{label}**{when} · {desc} {chips}".rstrip())
+        lead = f"**{label}**{when} · " if name else ""
+        out.append(f"- {lead}{desc} {chips}".rstrip())
     return "\n".join(out)
 
 
@@ -193,9 +194,9 @@ def readme():
         picture("header", "https://vishnukumarss.in", f"{NAME}. {TAGLINE} {AVAILABILITY or ''}".strip()),
         md_section(ABOUT, linked=False),
         experience + f"\n\n<sub>Most of my work lives in private repos on {accounts}, GitLab, Bitbucket "
-                     f"and client accounts I can't share. Receipts on request.</sub>",
+                     f"and client accounts I can't share.</sub>",
         md_section(PROJECTS),
-        "### Stack `the toolbox`\n\n" + picture("stack", "https://vishnukumarss.in", stack_alt),
+        "### Stack\n\n" + picture("stack", "https://vishnukumarss.in", stack_alt),
         " · ".join(f"[{t}]({u})" for t, u in FOOTER_LINKS),
     ]
     return "\n\n".join(parts) + "\n"
