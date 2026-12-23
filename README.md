@@ -13,7 +13,7 @@ I've been a Software Engineer L2 at [Think Future Technologies](https://tftus.co
 
 ### Projects
 
-Outside work, because one codebase a day is apparently not enough, I've built [GVerify](https://gverify.in/), a background verification platform on Django, React and AWS, a [food management system](https://github.com/VishnuKumarSS/Food-Management-System-ReactJS-FE) for restaurant orders and inventory, a [user management dashboard](https://github.com/VishnuKumarSS/User-Management-Admin-Dashboard) with Firebase sign-in, a [society management app](https://github.com/VishnuKumarSS/Society-Management-Application) for housing listings, news and complaints (mostly complaints), and a [real-time chat app](https://github.com/VishnuKumarSS/Interactive-Chat-App-Websockets) over WebSockets. More on [my website](https://vishnukumarss.in/projects), if you're still reading.
+Outside work, because one codebase a day is apparently not enough, I've built [GVerify](https://gverify.in/), a background verification platform on Django, React and AWS, [BillPlease](https://github.com/VishnuKumarSS/billplease-food-management-frontend), a food management system for restaurant orders and inventory, [WhosThatUser](https://github.com/VishnuKumarSS/whosthatuser-management), a user management dashboard with Firebase sign-in, [WrongFlat](https://github.com/VishnuKumarSS/wrongflat-society-management), a society management app for housing listings, news and complaints (mostly complaints), and [OpenTalk](https://github.com/VishnuKumarSS/opentalk-chat-application), a real-time chat app over WebSockets. More on [my website](https://vishnukumarss.in/projects), if you're still reading.
 
 ### Stack
 
